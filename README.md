@@ -4,26 +4,26 @@
 [![Instagram](https://img.shields.io/badge/Instagram-55b56a?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/attinacio)
 [![Email](https://img.shields.io/badge/Email-55b56a?style=flat-square&logo=gmail&logoColor=white)](mailto:antonio.inacio@ufpi.edu.br)
 
-Computer Science student at the Federal University of Piauí (UFPI), in my 6th semester. Most of the work here comes from my courses, and each repository explains what was built and how to run it. I am looking for my first internship.
+Estudante de Ciência da Computação na Universidade Federal do Piauí (UFPI), no 6º período. A maior parte dos projetos aqui vem das disciplinas do curso, e cada repositório explica o que foi feito e como rodar. Estou procurando meu primeiro estágio.
 
-## Featured projects
+## Projetos em destaque
 
-**[UniVendas](https://github.com/ES2-UFPI/UniVendas)** · [live](https://univendas-ufpi.netlify.app/)
-PWA that connects the campus community to local vendors. Team project for Software Engineering II, where I am the top contributor.
+**[UniVendas](https://github.com/ES2-UFPI/UniVendas)** · [no ar](https://univendas-ufpi.netlify.app/)
+PWA que conecta a comunidade do campus a vendedores locais. Projeto em equipe da disciplina de Engenharia de Software II, em que sou o maior contribuidor.
 `TypeScript` `React` `Supabase` `Leaflet` `Vitest`
 
-**[Simple Call](https://github.com/antonioinaciodev/simple-call)** · [live](https://simplecall.antonioinaciodev.workers.dev)
-Link-based voice, video and 1080p60 screen sharing for playing games with friends. Media goes peer-to-peer between browsers (WebRTC); a Cloudflare Worker only handles signaling. Ships as a web app plus Windows and Android apps. Built with [Claude Code](https://claude.com/claude-code).
+**[Simple Call](https://github.com/antonioinaciodev/simple-call)** · [no ar](https://simplecall.antonioinaciodev.workers.dev)
+Chamadas por link com voz, vídeo e transmissão de tela em 1080p60 para jogar com os amigos. A mídia vai direto entre os navegadores (WebRTC P2P), e um Cloudflare Worker cuida só da sinalização. Funciona no navegador e tem apps para Windows e Android. Feito com [Claude Code](https://claude.com/claude-code).
 `TypeScript` `React` `WebRTC` `Cloudflare Workers` `Electron` `Capacitor`
 
-## Coursework
+## Disciplinas
 
-| Area | Projects |
+| Área | Projetos |
 | --- | --- |
-| Networks and distributed systems | [reliable-udp-protocol](https://github.com/antonioinaciodev/reliable-udp-protocol) (Go-Back-N over UDP) · [swim-failure-detector](https://github.com/antonioinaciodev/swim-failure-detector) (SWIM gossip P2P chat) |
-| Computer architecture | [histogram-equalizer-assembly](https://github.com/antonioinaciodev/histogram-equalizer-assembly) (RISC-V assembly) · [digital-circuits-logisim](https://github.com/antonioinaciodev/digital-circuits-logisim) · [riscv-pipeline-vhdl](https://github.com/antonioinaciodev/riscv-pipeline-vhdl) (5-stage RV32I pipeline; team repository hosted on my account, implemented mostly by teammates) |
-| Graphics and image processing | [opengl-paint-clone](https://github.com/antonioinaciodev/opengl-paint-clone) (C++, rasterization) · [morphological-coin-detection](https://github.com/antonioinaciodev/morphological-coin-detection) (OpenCV) · [python-image-processor](https://github.com/antonioinaciodev/python-image-processor) |
-| Algorithms and AI | [8-puzzle-search-algorithms](https://github.com/antonioinaciodev/8-puzzle-search-algorithms) (BFS, DFS, A*) · [graph-coloring-java](https://github.com/antonioinaciodev/graph-coloring-java) · [hybrid-sort-benchmark](https://github.com/antonioinaciodev/hybrid-sort-benchmark) · [data-structures-algorithms](https://github.com/antonioinaciodev/data-structures-algorithms) · [linear-algebra-toolkit](https://github.com/antonioinaciodev/linear-algebra-toolkit) |
-| Systems (unfinished) | [sdl-terminal-study](https://github.com/antonioinaciodev/sdl-terminal-study) (PTY, fork/exec, SDL3) |
+| Redes e sistemas distribuídos | [reliable-udp-protocol](https://github.com/antonioinaciodev/reliable-udp-protocol) (Go-Back-N sobre UDP) · [swim-failure-detector](https://github.com/antonioinaciodev/swim-failure-detector) (chat P2P com o protocolo SWIM) |
+| Arquitetura de computadores | [histogram-equalizer-assembly](https://github.com/antonioinaciodev/histogram-equalizer-assembly) (Assembly RISC-V) · [digital-circuits-logisim](https://github.com/antonioinaciodev/digital-circuits-logisim) · [riscv-pipeline-vhdl](https://github.com/antonioinaciodev/riscv-pipeline-vhdl) (pipeline RV32I de 5 estágios; repositório da equipe hospedado na minha conta, implementado principalmente pelos colegas) |
+| Computação gráfica e imagens | [opengl-paint-clone](https://github.com/antonioinaciodev/opengl-paint-clone) (C++, rasterização) · [morphological-coin-detection](https://github.com/antonioinaciodev/morphological-coin-detection) (OpenCV) · [python-image-processor](https://github.com/antonioinaciodev/python-image-processor) |
+| Algoritmos e IA | [8-puzzle-search-algorithms](https://github.com/antonioinaciodev/8-puzzle-search-algorithms) (BFS, DFS, A*) · [graph-coloring-java](https://github.com/antonioinaciodev/graph-coloring-java) · [hybrid-sort-benchmark](https://github.com/antonioinaciodev/hybrid-sort-benchmark) · [data-structures-algorithms](https://github.com/antonioinaciodev/data-structures-algorithms) · [linear-algebra-toolkit](https://github.com/antonioinaciodev/linear-algebra-toolkit) |
+| Sistemas (não finalizado) | [sdl-terminal-study](https://github.com/antonioinaciodev/sdl-terminal-study) (PTY, fork/exec, SDL3) |
 
-**Languages used in these projects:** TypeScript, Python, C, C++, Java, VHDL, RISC-V assembly
+**Linguagens usadas nesses projetos:** TypeScript, Python, C, C++, Java, VHDL, Assembly RISC-V
