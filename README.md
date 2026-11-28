@@ -8,11 +8,11 @@ Estudante de Ciência da Computação na Universidade Federal do Piauí (UFPI), 
 
 ## Projetos em destaque
 
-**[UniVendas](https://github.com/ES2-UFPI/UniVendas)** · [no ar](https://univendas-ufpi.netlify.app/)
+**[UniVendas](https://github.com/ES2-UFPI/UniVendas)** · [no ar](https://univendas-ufpi.netlify.app/)\
 PWA que conecta a comunidade do campus a vendedores locais. Projeto em equipe da disciplina de Engenharia de Software II, em que sou o maior contribuidor.
 `TypeScript` `React` `Supabase` `Leaflet` `Vitest`
 
-**[Simple Call](https://github.com/antonioinaciodev/simple-call)** · [no ar](https://simplecall.antonioinaciodev.workers.dev)
+**[Simple Call](https://github.com/antonioinaciodev/simple-call)** · [no ar](https://simplecall.antonioinaciodev.workers.dev)\
 Chamadas por link com voz, vídeo e transmissão de tela em 1080p60 para jogar com os amigos. A mídia vai direto entre os navegadores (WebRTC P2P), e um Cloudflare Worker cuida só da sinalização. Funciona no navegador e tem apps para Windows e Android. Feito com [Claude Code](https://claude.com/claude-code).
 `TypeScript` `React` `WebRTC` `Cloudflare Workers` `Electron` `Capacitor`
 
